@@ -4,7 +4,7 @@
 
 A 3D game about swinging between skyscrapers. Run off a roof, catch a building with your web and let go on the way up. I made it with AI.
 
-It needs a computer with a keyboard and mouse. To play, download this repository, run `python3 -m http.server` in its folder and open http://localhost:8000.
+**[Play the game](https://nasifahammed.github.io/skyline-swing/)** on a computer with a keyboard and mouse.
 
 ## How to play
 
